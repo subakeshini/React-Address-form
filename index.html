@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shipping Address</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+form {
+  max-width: 400px;
+}
+label {
+  display: block;
+  margin: 10px 0;
+}
+input {
+  width: 100%;
+  padding: 5px;
+}
+
+  </style>
+</head>
+<body>
+  <h1>Shipping Address Form</h1>
+  <form id="address-form">
+    <label>Full Name: <input type="text" id="name" required></label><br>
+    <label>Phone Number: <input type="text" id="phone" required></label><br>
+    <label>Street Address: <input type="text" id="street" required></label><br>
+    <label>City: <input type="text" id="city" required></label><br>
+    <label>State: <input type="text" id="state" required></label><br>
+    <label>Pincode: <input type="text" id="pincode" required></label><br><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="confirmation" style="color: green; font-weight: bold;"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
